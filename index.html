@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Careers at Spark Electrical | Red Deer Is Hiring Electricians</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0d0d0d;--bg2:#000000;--panel:#141414;--card:#1a1a1a;--line:#373837;
+    --yellow:#f5bb23;--yellow-h:#ffcc33;
+    --txt:#ffffff;--muted:#bdbdbd;--muted2:#737373;
+    --in-bg:#1a1a1a;--in-txt:#e8e8e8;--in-bd:#373837;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:"Inter",system-ui,Arial,sans-serif;background:var(--bg);color:var(--txt);
+    font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+  h1,h2,h3,h4,.eyebrow,.kicker,.btn,.logo-txt{font-family:"Montserrat",sans-serif;text-transform:uppercase;letter-spacing:.05em}
+  .amber{color:var(--yellow);font-style:italic}
+  .draft-flag{background:var(--yellow);color:#0d0d0d;text-align:center;font-size:12px;font-weight:700;
+    padding:8px 14px;letter-spacing:.04em;font-family:"Montserrat",sans-serif;text-transform:uppercase}
+
+  /* NAV */
+  nav{position:sticky;top:0;z-index:50;background:rgba(13,13,13,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;height:70px}
+  .nav-in img{height:34px;display:block}
+  .btn{display:inline-block;background:var(--yellow);color:#0d0d0d;font-weight:700;font-size:14px;text-decoration:none;
+    padding:13px 26px;border-radius:3px;border:none;cursor:pointer;transition:background .15s}
+  .btn:hover{background:var(--yellow-h)}
+  .btn-lg{font-size:16px;padding:17px 38px}
+  .nav .btn{padding:11px 22px;font-size:13px}
+
+  /* HERO */
+  .hero{position:relative;border-bottom:1px solid var(--line)}
+  .hero-bg{position:absolute;inset:0;background:url('spark-hero.jpg') center/cover no-repeat;opacity:.16;filter:grayscale(.3)}
+  .hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,13,13,.7),var(--bg))}
+  .hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center;padding:70px 0 78px}
+  .eyebrow{display:inline-block;font-size:12px;font-weight:700;color:var(--yellow);
+    border:1px solid var(--yellow);border-radius:2px;padding:6px 13px;margin-bottom:22px}
+  h1{font-size:50px;font-weight:800;line-height:1.08;letter-spacing:.02em}
+  h1 .hl{color:var(--yellow)}
+  .sub{font-family:"Inter";text-transform:none;letter-spacing:normal;color:var(--muted);font-size:19px;margin-top:20px;max-width:540px}
+  .trust{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+  .chip{font-family:"Montserrat";font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;
+    background:var(--card);border:1px solid var(--line);border-radius:2px;padding:9px 13px;color:#d8d8d8}
+  .chip b{color:var(--yellow);font-weight:700}
+  .cta-wrap{margin-top:34px}
+  .cta-note{font-family:"Inter";text-transform:none;letter-spacing:normal;color:var(--muted2);font-size:13px;margin-top:13px}
+
+  .video-box{border:1px solid var(--line);border-radius:4px;overflow:hidden;background:var(--bg2)}
+  .video-ph{aspect-ratio:16/9;display:flex;flex-direction:column;align-items:center;justify-content:center;
+    background:url('spark-service-1.jpg') center/cover no-repeat;position:relative;text-align:center;padding:20px}
+  .video-ph::before{content:"";position:absolute;inset:0;background:rgba(13,13,13,.6)}
+  .play{position:relative;width:66px;height:66px;border-radius:50%;background:var(--yellow);display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+  .play::after{content:"";border-left:21px solid #0d0d0d;border-top:13px solid transparent;border-bottom:13px solid transparent;margin-left:5px}
+  .video-ph strong{position:relative;font-family:"Montserrat";text-transform:uppercase;letter-spacing:.05em;font-size:14px;color:#fff}
+  .video-ph span{position:relative;font-size:12px;margin-top:5px;color:var(--muted)}
+
+  /* SECTIONS */
+  section.blk{padding:74px 0;border-top:1px solid var(--line)}
+  .kicker{color:var(--yellow);font-weight:700;font-size:13px;margin-bottom:14px}
+  h2{font-size:36px;font-weight:800;line-height:1.12}
+  .lead{font-family:"Inter";text-transform:none;letter-spacing:normal;color:var(--muted);font-size:19px;margin-top:16px;max-width:680px}
+
+  .pain{list-style:none;margin-top:30px;display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid var(--line)}
+  .pain li{padding:18px 4px 18px 22px;font-size:17px;color:#dcdcdc;border-bottom:1px solid var(--line);position:relative}
+  .pain li::before{content:"";position:absolute;left:0;top:50%;transform:translateY(-50%);width:6px;height:6px;background:var(--yellow)}
+  .pain-foot{margin-top:26px;font-family:"Montserrat";text-transform:uppercase;letter-spacing:.04em;font-size:19px;font-weight:700}
+
+  .perks{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0;margin-top:34px;border:1px solid var(--line)}
+  .perk{padding:26px 24px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .perk .ico{font-size:24px}
+  .perk h4{font-size:15px;font-weight:700;margin:12px 0 8px;color:#fff}
+  .perk p{font-family:"Inter";text-transform:none;letter-spacing:normal;color:var(--muted);font-size:14px}
+
+  .mac{display:grid;grid-template-columns:.85fr 1.15fr;gap:44px;align-items:center}
+  .mac-photo{aspect-ratio:4/5;border:1px solid var(--line);border-radius:4px;
+    background:url('spark-service-1.jpg') center/cover no-repeat;filter:grayscale(1)}
+  .quote{border-left:2px solid var(--yellow);padding:6px 0 6px 22px;margin-top:24px;font-family:"Inter";
+    text-transform:none;letter-spacing:normal;font-size:19px;font-style:italic;color:#eaeaea}
+
+  .who{border:1px solid var(--line);border-left:3px solid var(--yellow);background:var(--panel);padding:40px 36px}
+  .who p{font-family:"Inter";text-transform:none;letter-spacing:normal;font-size:21px;line-height:1.5;color:#eaeaea;max-width:800px}
+  .who .punch{color:var(--yellow);font-weight:600}
+
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:34px;border:1px solid var(--line)}
+  .step{padding:26px 22px;border-right:1px solid var(--line)}
+  .step:last-child{border-right:none}
+  .step .n{font-family:"Montserrat";font-weight:800;font-size:30px;color:var(--yellow);margin-bottom:12px}
+  .step h4{font-size:15px;font-weight:700;margin-bottom:7px}
+  .step p{font-family:"Inter";text-transform:none;letter-spacing:normal;color:var(--muted);font-size:14px}
+
+  .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:32px}
+  .gallery div{aspect-ratio:1;border:1px solid var(--line);border-radius:4px;background-size:cover;background-position:center;filter:grayscale(.5)}
+
+  .final{text-align:center;padding:88px 0}
+  .final h2{font-size:42px}
+  .final .lead{margin:18px auto 32px}
+
+  footer{border-top:1px solid var(--line);padding:34px 0;color:var(--muted2);font-size:13px;
+    font-family:"Inter";text-transform:none;letter-spacing:normal}
+  footer img{height:26px;margin-bottom:14px;opacity:.85}
+  footer a{color:var(--muted);text-decoration:none}
+
+  @media(max-width:880px){
+    .hero-grid{grid-template-columns:1fr;gap:34px;padding:48px 0 56px}
+    h1{font-size:34px}
+    .pain,.perks,.steps{grid-template-columns:1fr}
+    .perk{border-right:none}
+    .mac{grid-template-columns:1fr}
+    .gallery{grid-template-columns:1fr 1fr}
+    h2{font-size:28px}.final h2{font-size:30px}
+  }
+</style>
+</head>
+<body>
+
+<div class="draft-flag">Draft for review — yellow italic text = confirm specifics with Mac before this goes live</div>
+
+<nav><div class="wrap nav-in">
+  <img src="spark-logo-yellow.png" alt="Spark Electrical Services">
+  <a href="apply.html" class="btn">Apply Now</a>
+</div></nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-bg"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Now Hiring · Red Deer &amp; Central Alberta</span>
+      <h1>Red Deer's Best Electricians <span class="hl">Work Here.</span> Are You One of Them?</h1>
+      <p class="sub">Spark is growing, and we're hiring ticketed electricians who want more. More money, more responsibility, and a real path to running their own crew. Better pay, real growth, and an owner who's still on the tools.</p>
+      <div class="trust">
+        <div class="chip">⚡ <b>Red Deer</b> Owned &amp; Operated</div>
+        <div class="chip">Master Electrician–Led</div>
+        <div class="chip">$5M Insured · WCB Covered</div>
+        <div class="chip"><span class="amber">Tickets &amp; Upgrading Paid</span></div>
+      </div>
+      <div class="cta-wrap">
+        <a href="apply.html" class="btn btn-lg">Apply Now</a>
+        <p class="cta-note">🔒 Takes 2 minutes · 100% confidential if you've still got a job</p>
+      </div>
+    </div>
+    <div>
+      <div class="video-box"><div class="video-ph">
+        <div class="play"></div>
+        <strong>Mac's Video Goes Here</strong>
+        <span>60-sec message from the owner — drop the file in once shot</span>
+      </div></div>
+    </div>
+  </div>
+</header>
+
+<!-- READY FOR MORE -->
+<section class="blk"><div class="wrap">
+  <div class="kicker">Ready for More?</div>
+  <h2>You're Good. You're Ready for What's Next.</h2>
+  <ul class="pain">
+    <li>You want to be paid for how good you actually are.</li>
+    <li>You want a real shot at running a crew, not the same rung forever.</li>
+    <li>You want bigger jobs, new tickets, more responsibility.</li>
+    <li>You want an owner who backs you and a crew worth showing up for.</li>
+    <li>You want to build something, not just clock in and clock out.</li>
+    <li>You're not broken where you are. You're just ready to level up.</li>
+  </ul>
+  <p class="pain-foot">If that's you, you're in the right place.</p>
+</div></section>
+
+<!-- WHY SPARK -->
+<section class="blk"><div class="wrap">
+  <div class="kicker">Why Spark</div>
+  <h2>What Makes This Shop Different.</h2>
+  <p class="lead">No vague "great culture" line. The real things that matter when you're choosing where to spend your days.</p>
+  <div class="perks">
+    <div class="perk"><div class="ico">💰</div><h4>Paid What You're Worth</h4><p class="amber">Journeymen $42–$52/hr based on experience, Red Seal premium on top. Paid every two weeks, on time, every time. OT at 1.5x.</p></div>
+    <div class="perk"><div class="ico">🚚</div><h4>Truck &amp; Tools Sorted</h4><p class="amber">Company truck and fuel card, power tools and test gear provided, plus a phone allowance.</p></div>
+    <div class="perk"><div class="ico">📅</div><h4>A Real Life Outside Work</h4><p class="amber">Mostly Monday to Friday day work. Weekends are rare, and always paid overtime. Home for dinner.</p></div>
+    <div class="perk"><div class="ico">📈</div><h4>Somewhere to Go</h4><p class="amber">A real ladder: apprentice to journeyman to lead hand to foreman to running your own crew as we grow.</p></div>
+    <div class="perk"><div class="ico">🎓</div><h4>We Invest in You</h4><p class="amber">We sponsor apprentices and cover your schooling, upgrading, and ticket renewals.</p></div>
+    <div class="perk"><div class="ico">🔧</div><h4>Work Worth Doing</h4><p class="amber">A mix of residential service, commercial fit-outs, and new construction. Never the same day twice.</p></div>
+  </div>
+</div></section>
+
+<!-- MEET MAC -->
+<section class="blk"><div class="wrap">
+  <div class="kicker">Meet the Owner</div>
+  <div class="mac">
+    <div class="mac-photo" title="Replace with a photo of Mac on site"></div>
+    <div>
+      <h2>I'm Mac. I Own Spark.</h2>
+      <p class="lead">I'm a Master Electrician and I came up on the tools, same as you. I'm not an owner you only see on payday. I'm on site, I back my crew with customers, and I run a safe, properly licensed shop. Spark is growing because we do the work right, and I want good people to grow with it.</p>
+      <div class="quote">"<span class="amber">Best shop I've worked at. Mac actually listens, the pay's right, and there's room to move up. Wish I'd come over sooner.</span>"<br><span style="font-size:14px;color:var(--muted2);font-style:normal">— <span class="amber">[Real quote + name from one of Mac's crew]</span></span></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- WHO WE WANT -->
+<section class="blk"><div class="wrap">
+  <div class="kicker">Straight Up</div>
+  <div class="who">
+    <p>This isn't for everyone. We want <span class="punch">ticketed electricians who take pride in clean work</span>, show up on time, and actually want to go somewhere. If you cut corners, watch the clock, or need babysitting, this isn't the shop for you.<br><br>But if that fired you up instead of putting you off? <span class="punch">You're probably who we're looking for.</span></p>
+  </div>
+</div></section>
+
+<!-- THE WORK -->
+<section class="blk"><div class="wrap">
+  <div class="kicker">The Crew</div>
+  <h2>The Work You'd Be Doing.</h2>
+  <div class="gallery">
+    <div style="background-image:url('spark-service-1.jpg')"></div>
+    <div style="background-image:url('spark-service-2.jpg')"></div>
+    <div style="background-image:url('spark-service-3.jpg')"></div>
+    <div style="background-image:url('spark-service-4.jpg')"></div>
+  </div>
+</div></section>
+
+<!-- HOW IT WORKS -->
+<section class="blk"><div class="wrap">
+  <div class="kicker">How It Works</div>
+  <h2>Four Steps. No Drawn-Out Runaround.</h2>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><h4>Apply</h4><p>Fill out the quick form. Two minutes. Confidential.</p></div>
+    <div class="step"><div class="n">2</div><h4>Quick Call</h4><p>A short chat to learn about you and your ticket.</p></div>
+    <div class="step"><div class="n">3</div><h4>Meet Mac</h4><p>Sit down with the owner, see if it's a fit both ways.</p></div>
+    <div class="step"><div class="n">4</div><h4>Get to Work</h4><p>Grab your truck and start building something.</p></div>
+  </div>
+</div></section>
+
+<!-- FINAL CTA -->
+<section class="final"><div class="wrap">
+  <h2>Ready for More?<br>Let's Build It.</h2>
+  <p class="lead">Takes 2 minutes, and it's completely confidential if you've still got a job.</p>
+  <a href="apply.html" class="btn btn-lg">Apply at Spark</a>
+</div></section>
+
+<footer><div class="wrap">
+  <img src="spark-logo-yellow.png" alt="Spark Electrical Services"><br>
+  Spark Electrical Services Ltd. · 4676 61 St Unit 5, Red Deer, AB · <a href="tel:+14039865129">(403) 986-5129</a><br>
+  Now hiring ticketed electricians across Red Deer &amp; Central Alberta.<br>
+  <span style="color:#55555c">Confidential applications welcome — your current employer will never know you applied.</span>
+</div></footer>
+
+</body>
+</html>
